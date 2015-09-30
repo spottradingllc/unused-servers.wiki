@@ -58,4 +58,8 @@ We separate data by `Offline servers`, servers with an `old unsupported OS`, `de
 
 Sample console output:
 
-!https://github.com/spottradingllc/unused-servers/wiki/assets/rolling.pngassets/console_output.png
+![](https://github.com/spottradingllc/unused-servers/wiki/assets/console_output.png)
+
+Sample email output:
+
+![](https://github.com/spottradingllc/unused-servers/wiki/assets/email_output.png)
