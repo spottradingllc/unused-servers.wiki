@@ -11,3 +11,15 @@ Average (or maximum) user CPU time % on the server should be below this value
 
 `Thresholds.Logins`: **0.001**  
 Maximum number of logins should be below this value
+
+`TimeForAnalysys.DaysBack`: **29**  
+Days to analyze to determine if server is being unused
+
+`Logging.DebugOut`: **True** or **False**
+Display debug information during script run. Helpful when troubleshooting the script.
+
+`SaltMaster.<Environment>Alias`  
+DNS Alias of Salt master in a particular environment. Provide server DNS name if you do not use DNS alias.
+
+`SaltMaster.<Environment>Name`  
+Server name of salt master in a particular environment. Should match DNS alias name if you do not use DNS aliases.
