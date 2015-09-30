@@ -25,8 +25,20 @@ We distribute all scripts with `Salt` - our preferred open source management sol
 Once we collect this information for 29 days (something we decided was a safe number in our environment) we analyze it based on the following criteria:
 
 1. There should be `0 logins` to a server, for the exceptions of `root` in Linux and `LOCAL SERVICE`, `NETWORK SERVICE`, `SYSTEM`, `Administrator` and a couple of service account in Windows. We use service accounts for software we run so running it under any of the above accounts is not supported (for security and manageability reasons).
-2. CPU user time should be below 2.0%
-3. Network kbout for all network cards should be below 3.0
+2. CPU user time should be below `2.0%`
+3. Network kbout for all network cards should be below `3.0`
 
-*If computer satisfies all three requirements it is deemed as unused.*
+**If computer satisfies all three requirements it is deemed as unused.**
+
+Obviously we have exceptions for the rules. For this we created exception list that we keep in Zookeeper (you can modify it to keep it in any database or text file if you wish). So our process checks that exclusion list and *never touches* computers listed there.
+
+Once we determine that computer is not being used we start collecting data about this computer by using SaltStack, VMware, AWS, Zoom and Configuration Manager (our proprietary software configuration solution). 
+
+To be more specific - we collect grains from SaltStack (model of the server, serial number, CPU, OS etc.), notes from VMware (to provide more visibility into deprecated VM), Application tag from AWS instances (we require this tag to be created when we build AWS instances), information about applications deployed that we have in `Zoom` and Configuration Manager. 
+
+If computer is VMware virtual machine or AWS instance we shut it down and rename so another process can delete them completely after two weeks (again something we decided was safe in our environment). For all this we create Jira tickets to provide visibility to the entire company. 
+
+We only display information about physical servers - we do not shut them down - for mere reasons that by doing this we lose any visibility into the server (it disappears from everything that monitors it). 
+
+We currently are building Web based solution code name `Sledgehammer` that will provide more options on how to deal with virtual or physical servers and will have an PAI that we hope to start using during our software deployments. This will be open sourced once we have initial release.
 
