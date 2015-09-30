@@ -78,7 +78,7 @@ DNS alias or name of VMware vCenter server in a particular environment
 Comma separated list of Zookeeper servers in a particular environment
 
 `Exhibitor.Auth`: **Basic ISUWm,iw1dje=**  
-Exhibitor password in base64 format
+Exhibitor username and password in base64 format (use username:password to encode)
 
 `AWS.AccessKey`  
 AWS Access Key value. You need this to be able to connect to your AWS EC2 environment
