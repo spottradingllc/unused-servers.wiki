@@ -15,7 +15,7 @@ Maximum number of logins should be below this value
 `TimeForAnalysys.DaysBack`: **29**  
 Days to analyze to determine if server is being unused
 
-`Logging.DebugOut`: **True** or **False**
+`Logging.DebugOut`: **True** or **False**  
 Display debug information during script run. Helpful when troubleshooting the script.
 
 `SaltMaster.<Environment>Alias`  
