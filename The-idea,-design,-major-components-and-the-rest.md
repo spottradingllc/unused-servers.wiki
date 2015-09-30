@@ -14,9 +14,9 @@ We also use custom scripts to collect the number of logins per day onto each ser
 
 The paths in Graphite server for the data we use look lie this:
 
-`<Computer Name>.nettotals.kbout.*`
-`<Computer Name>.cputotals.user`
-`<Computer Name>.logins.count`
+`<Computer Name>.nettotals.kbout.*`  
+`<Computer Name>.cputotals.user`  
+`<Computer Name>.logins.count`  
 
 We had to modify `Graphite-PowerShell-Functions` in order to send Windows CPU and network stats to the same path as Linux servers have (to simplify scripting of getting data from Graphite)
 
