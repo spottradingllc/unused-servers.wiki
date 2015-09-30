@@ -75,4 +75,17 @@ Password of the user to be used for claiming servers
 DNS alias or name of VMware vCenter server in a particular environment
 
 `Zookeeper.<Environment>`: **Zoo1, Zoo2, Zoo3, Zoo4, Zoo5**  
-Comma separated list of Zookeeper servers in a particular environemnt
+Comma separated list of Zookeeper servers in a particular environment
+
+`Exhibitor.Auth`: **Basic ISUWm,iw1dje=**  
+Exhibitor password in base64 format
+
+`AWS.AccessKey`  
+AWS Access Key value. You need this to be able to connect to your AWS EC2 environment
+
+`AWS.SecretKey`  
+AWS secret key value. You need this to be able to connect to your AWS EC2 environment
+
+`AWS.Region`  
+AWS region where you host your instances
+
