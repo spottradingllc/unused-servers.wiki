@@ -1,6 +1,6 @@
 # Configuration File Parameters
 
-`Parameter Name`: **Sample Value**
+### `Parameter Name`: **Sample Value**
 ---
 `Sensitivity`: **Low** or **High**  
 This parameter controls whether we use _averageBelow_ or_ maximumBelow_ Graphite functions. _averageBelow_ will provide more results but is prone to more false positives (we started using this function only after we determined that in **our** environment it provides reliable results).  
