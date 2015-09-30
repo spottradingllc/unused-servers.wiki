@@ -15,7 +15,7 @@ Switch parameter. Cmdlet will list all Zookeeper exceptions that we currently ha
 `-AddException`: **Test_Server**  
 Adds exception for the specified server name. _Case sensitive!_
 
-`-Description`: **Test Server**  
+`-Description`: **"Test Server"**  
 Description for the server that we add to exceptions list
 
 `-RemoveException`: **Test_Server**  
