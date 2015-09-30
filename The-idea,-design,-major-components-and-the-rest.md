@@ -40,5 +40,5 @@ If computer is VMware virtual machine or AWS instance we shut it down and rename
 
 We only display information about physical servers - we do not shut them down - for mere reasons that by doing this we lose any visibility into the server (it disappears from everything that monitors it). 
 
-We currently are building Web based solution code name `Sledgehammer` that will provide more options on how to deal with virtual or physical servers and will have an PAI that we hope to start using during our software deployments. This will be open sourced once we have initial release.
+We currently are building Web based solution code name `Sledgehammer` that will provide more options on how to deal with virtual or physical servers and will have an API that we hope to start using during our software deployments. This will be open sourced once we have initial release.
 
