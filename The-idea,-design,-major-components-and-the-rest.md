@@ -8,9 +8,9 @@ Thus came the idea of designing the process that will find those unused resource
 
 ## Design and Major components
 
-Design of this solution is pretty straight forward. We use collectl to gather CPU and Network statistics from Linux servers into `Graphite` and modified version of https://github.com/MattHodge/Graphite-PowerShell-Functions to collect the same information from Windows.
+Design of this solution is pretty straight forward. We use collectl to gather CPU and Network statistics from Linux servers into `Graphite` and modified version of [Graphite-PowerShell-Functions](https://github.com/MattHodge/Graphite-PowerShell-Functions) to collect the same information from Windows.
 
-We also use custom scripts to collect the number of logins per day onto each server - bash for Linux and PowerShell for Windows https://github.com/spottradingllc/get-logins-to-graphite.
+We also use [custom scripts](https://github.com/spottradingllc/get-logins-to-graphite) to collect the number of logins per day onto each server - bash for Linux and PowerShell for Windows.
 
 The paths in Graphite server for the data we use look like this:
 
