@@ -1,4 +1,4 @@
-# What To Expect
+### What To Expect
 
 `UnusedServers` open source project is something we consider as an idea that you modify to fit your own needs.
 
