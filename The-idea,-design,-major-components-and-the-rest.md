@@ -34,8 +34,8 @@ Obviously we have exceptions for the rules. For this we created exception list t
 
 Once we determine that computer is not being used we start collecting data about this computer by using SaltStack, VMware, AWS, Zoom and Configuration Manager (our proprietary software configuration solution). 
 
+`This is where most likely you would need to modify the module:`
 To be more specific - we collect grains from SaltStack (model of the server, serial number, CPU, OS etc.), notes from VMware (to provide more visibility into deprecated VM), Application tag from AWS instances (we require this tag to be created when we build AWS instances), information about applications deployed that we have in `Zoom` and Configuration Manager. 
-
 If computer is VMware virtual machine or AWS instance we shut it down and rename so another process can delete them completely after two weeks (again something we decided was safe in our environment). For all this we create Jira tickets to provide visibility to the entire company. 
 
 We only display information about physical servers - we do not shut them down - for mere reasons that by doing this we lose any visibility into the server (it disappears from everything that monitors it). 
@@ -55,3 +55,6 @@ We separate data by `Offline servers`, servers with an `old unsupported OS`, `de
 `Deprecated` servers will only be displayed if we provided `-DeprecateVMs` parameter. As name suggest we display all servers that were shutdown in VMware or AWS environments.
 
 `Unused` servers will display all servers that are ready to be re-used. The list will include physical and virtual servers if `-DeprecateVMs` parameter is not specified. It will only show physical computers if `-DeprectaeVMs`parameter was specified.
+
+Sample console output:
+
