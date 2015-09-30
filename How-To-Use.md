@@ -10,8 +10,15 @@ If you prefer to get email, run the script with `-Email` parameter:
 
 ---
 
-If you need to add particular server to exceptions list run the script with `-AddException` and `-Description`:
+Run the script with `-AddException` and `-Description` if you need to add particular server to exceptions list :
 
 `Get-UnusedServers -Environment Staging -AddException TestServer -Description "Delete after test is done"`  
 
 ---
+
+Run the script with `-ListExceptions` parameter if you want to see all exceptions in a particular environment: 
+
+`Get-UnusedServers -Environment Production -ListExceptions`
+
+---
+
