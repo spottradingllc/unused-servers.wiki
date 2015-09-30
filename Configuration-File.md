@@ -77,7 +77,7 @@ DNS alias or name of VMware vCenter server in a particular environment
 `Zookeeper.<Environment>`: **Zoo1, Zoo2, Zoo3, Zoo4, Zoo5**  
 Comma separated list of Zookeeper servers in a particular environment
 
-`Exhibitor.Auth`: **Basic ISUWm,iw1dje=**  
+`Exhibitor.Auth`: **Basic dGVzdDoxMjM0NTY=**  
 Exhibitor username and password in base64 format (use `username:password` to encode)
 
 `AWS.AccessKey`  
