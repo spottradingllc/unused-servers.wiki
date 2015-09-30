@@ -58,4 +58,4 @@ We separate data by `Offline servers`, servers with an `old unsupported OS`, `de
 
 Sample console output:
 
-!pics/Console_Output.PNG!
+!assets/console_output.png!
