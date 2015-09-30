@@ -20,7 +20,7 @@ Run the script with `-ListExceptions` parameter if you want to see all exception
 
 `Get-UnusedServers -Environment Production -ListExceptions`
 
-![](https://github.com/spottradingllc/unused-servers/wiki/assets/zoo_exceptions.png)
+![](https://github.com/spottradingllc/unused-servers/wiki/assets/zookeeper_exceptions.png)
 
 ---
 
