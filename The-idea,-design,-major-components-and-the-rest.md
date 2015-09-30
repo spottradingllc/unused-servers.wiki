@@ -42,3 +42,16 @@ We only display information about physical servers - we do not shut them down - 
 
 We currently are building Web based solution code name `Sledgehammer` that will provide more options on how to deal with virtual or physical servers and will have an API that we hope to start using during our software deployments. This will be open sourced once we have initial release.
 
+## Data Display
+
+There are two way to see data - on the PowerShell console or as an email report. 
+
+We separate data by `Offline servers`, servers with an `old unsupported OS`, `deprecated` servers and servers that are ready to be `re-used`.
+
+`Offline servers` are servers that were deprecated previously and we need to delete Graphite data for it so it does not take space on our server. Based on the parameters provides we either delete Graphite data or just display them.
+
+`Unsupported OS` servers need to be rebuild with OS that we currently support. We want to make sure we do not re-use servers that have version of Linux or Windows that we no longer supporting.
+
+`Deprecated` servers will only be displayed if we provided `-DeprecateVMs` parameter. As name suggest we display all servers that were shutdown in VMware or AWS environments.
+
+`Unused` servers will display all servers that are ready to be re-used. The list will include physical and virtual servers if `-DeprecateVMs` parameter is not specified. It will only show physical computers if `-DeprectaeVMs`parameter was specified.
