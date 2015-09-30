@@ -7,3 +7,6 @@ This will display result in PowerShell console without doing any deprecation. Th
 If you prefer to get email, run the script with `-Email` parameter:
 
 `Get-UnusedServers -Environment Staging -Email`
+---
+
+If you need to add particular server to exceptions list run the script with `-AddException` and `-Description`
