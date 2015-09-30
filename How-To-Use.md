@@ -2,6 +2,8 @@ The most easiest and safe method to get the result is to just run Get-UnusedServ
 
 `Get-UnusedServers -Environment Staging`
 
+![](https://github.com/spottradingllc/unused-servers/wiki/assets/console_output.png)
+
 This will display result in PowerShell console without doing any deprecation. This will allow you to review the result, add servers to exceptions list etc. Basically this is Read-only mode for the script.
 
 If you prefer to get email, run the script with `-Email` parameter:
@@ -37,5 +39,7 @@ Finally, run the script with `-DeprecateVMs` parameter if you are ready to depre
 This will send output to PowerShell console. Add `-Email` to get email report about unused servers (includng deprecated ones):
 
 `Get-UnusedServers -Environment Staging -DeprecateVMs -Email`
+
+![](https://github.com/spottradingllc/unused-servers/wiki/assets/email_output.png)
 
 You can schedule this command to run as often as you believe necessary for a particular environment. We run it every week on Friday night before our application stack restart to make sure that nothing was deprecated by mistake.
