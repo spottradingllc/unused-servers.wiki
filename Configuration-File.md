@@ -49,3 +49,9 @@ Linux kernel versions that are supported in your environment.
 
 `LinuxRegEx.OS`: **6.4|6.6**  
 Linux OS versions that are supported in your environment.
+
+`WindowsRegEx.kernel`: **6**  
+Windows kernel versions that are supported in your environment.
+
+`WindowsRegEx.OS`: **2008|2012**  
+Windows OS versions that are supported in your environment.
