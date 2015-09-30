@@ -24,3 +24,8 @@ Run the script with `-ListExceptions` parameter if you want to see all exception
 
 ---
 
+Run the script with `-RemoveException` if you want to remove particular server from exceptions list:
+
+`Get-UnusedServers -Environment Production -RemoveException TestServer`
+
+---
