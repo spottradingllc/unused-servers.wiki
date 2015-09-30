@@ -12,7 +12,7 @@ If you prefer to get email, run the script with `-Email` parameter:
 
 ---
 
-Run the script with `-AddException` and `-Description` if you need to add particular server to exceptions list :
+Run the script with `-AddException` and `-Description` if you need to add particular server to exceptions list:
 
 `Get-UnusedServers -Environment Staging -AddException TestServer -Description "Delete after test is done"`  
 
@@ -46,6 +46,6 @@ You can schedule this command to run as often as you believe necessary for a par
 
 ---
 
-Run the script with `-ClaimServer` parameter if you want to claim one of the servers and start using it
+Run the script with `-ClaimServer` parameter if you want to claim one of the servers and start using it:
 
 `Get-UnusedServers -Environment Staging -ClaimServer TestServer`
