@@ -9,5 +9,5 @@ Average (or maximum) traffic for all network cards on the server should be below
 `Thresholds.CPU`: **2.0**  
 Average (or maximum) user CPU time % on the server should be below this value
 
-`Thresholds.Logins`: **0.001**
+`Thresholds.Logins`: **0.001**  
 Maximum number of logins should be below this value
