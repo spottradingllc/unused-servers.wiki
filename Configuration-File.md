@@ -55,3 +55,10 @@ Windows kernel versions that are supported in your environment.
 
 `WindowsRegEx.OS`: **2008|2012**  
 Windows OS versions that are supported in your environment.
+
+`UseSaltCache`: **True** or **False**  
+Specifies whether to use Salt cache or not. Salt Cache will be open sourced soon. It significantly speeds up getting Salt grains from the servers.
+
+`SaltCacheName`  
+Salt Cache server name or DNS alias
+
