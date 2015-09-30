@@ -1,0 +1,13 @@
+# Configuration File Parameters
+
+`Sensitivity`: **Low** or **High**  
+This parameter controls whether we use _averageBelow_ or_ maximumBelow_ Graphite functions. _averageBelow_ will provide more results but is prone to more false positives (we started using this function only after we determined that in **our** environment it provides reliable results).  
+
+`Thresholds.Network`: **3.0**  
+Average (or maximum) traffic for all network cards on the server should be below this value
+
+`Thresholds.CPU`: **2.0**  
+Average (or maximum) user CPU time % on the server should be below this value
+
+`Thresholds.Logins`: **0.001**
+Maximum number of logins should be below this value
