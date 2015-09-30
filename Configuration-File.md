@@ -1,5 +1,7 @@
 # Configuration File Parameters
 
+`Parameter Name`: **Sample Value**
+---
 `Sensitivity`: **Low** or **High**  
 This parameter controls whether we use _averageBelow_ or_ maximumBelow_ Graphite functions. _averageBelow_ will provide more results but is prone to more false positives (we started using this function only after we determined that in **our** environment it provides reliable results).  
 
@@ -14,6 +16,9 @@ Maximum number of logins should be below this value
 
 `TimeForAnalysys.DaysBack`: **29**  
 Days to analyze to determine if server is being unused
+
+`ServersToAnalyze.Number`: **600**  
+How many servers to request from Graphite for analysis. Specify lower number if you just starting to avoid having too many false positives.
 
 `Logging.DebugOut`: **True** or **False**  
 Display debug information during script run. Helpful when troubleshooting the script.
@@ -31,5 +36,16 @@ DNS Alias of Graphite server in a particular environment. Provide server DNS nam
 Server name of Graphite server in a particular environment. Should match DNS alias name if you do not use DNS aliases.
 
 `Zoom.<Environment>Name`  
-Server name or DNS alias for your Zoom server. This portion will most likely need to be modified/remvoed in your environment.
+Server name or DNS alias for your Zoom server. _This portion will most likely need to be modified/remvoed in your environment_.
 
+`Email.From` ; 	`Email.To` ; `Email.CC`  
+Email addresses to use when sending email report.
+
+`Email.SMTP`  
+Email server name to use to send email report.
+
+`LinuxRegEx.kernel`: **2.6.32-358.el6.x86_64|2.6.32-504.el6.x86_64**  
+Linux kernel versions that are supported in your environment.
+
+`LinuxRegEx.OS`: **6.4|6.6**  
+Linux OS versions that are supported in your environment.
