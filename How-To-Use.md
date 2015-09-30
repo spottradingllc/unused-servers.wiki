@@ -43,3 +43,9 @@ This will send output to PowerShell console. Add `-Email` to get email report ab
 ![](https://github.com/spottradingllc/unused-servers/wiki/assets/email_output.png)
 
 You can schedule this command to run as often as you believe necessary for a particular environment. We run it every week on Friday night before our application stack restart to make sure that nothing was deprecated by mistake.
+
+---
+
+Run the script with `-ClaimServer` parameter if you want to claim one of the servers and start using it
+
+`Get-UnusedServers -Environment Staging -ClaimServer TestServer`
