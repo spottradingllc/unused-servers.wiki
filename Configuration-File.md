@@ -23,3 +23,13 @@ DNS Alias of Salt master in a particular environment. Provide server DNS name if
 
 `SaltMaster.<Environment>Name`  
 Server name of salt master in a particular environment. Should match DNS alias name if you do not use DNS aliases.
+
+`Graphite.<Environment>Alias`  
+DNS Alias of Graphite server in a particular environment. Provide server DNS name if you do not use DNS alias.
+
+`Graphite.<Environment>Name`  
+Server name of Graphite server in a particular environment. Should match DNS alias name if you do not use DNS aliases.
+
+`Zoom.<Environment>Name`  
+Server name or DNS alias for your Zoom server. This portion will most likely need to be modified/remvoed in your environment.
+
