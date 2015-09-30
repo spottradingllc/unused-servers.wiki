@@ -29,3 +29,13 @@ Run the script with `-RemoveException` if you want to remove particular server f
 `Get-UnusedServers -Environment Production -RemoveException TestServer`
 
 ---
+
+Finally, run the script with `-DeprecateVMs` parameter if you are ready to deprecate VMs and AWS instances:
+
+`Get-UnusedServers -Environment Staging -DeprecateVMs`
+
+This will send output to PowerShell console. Add `-Email` to get email report about unused servers (includng deprecated ones):
+
+`Get-UnusedServers -Environment Staging -DeprecateVMs -Email`
+
+You can schedule this command to run as often as you believe necessary for a particular environment. We run it every week on Friday night before our application stack restart to make sure that nothing was deprecated by mistake.
