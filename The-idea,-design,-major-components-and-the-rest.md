@@ -18,9 +18,9 @@ The paths in Graphite server for the data we use look like this:
 `<Computer Name>.cputotals.user`  
 `<Computer Name>.logins.count`  
 
-We had to modify `Graphite-PowerShell-Functions` in order to send Windows CPU and network stats to the same path as Linux servers have (to simplify scripting of getting data from Graphite)
+We had to modify [Graphite-PowerShell-Functions](https://github.com/MattHodge/Graphite-PowerShell-Functions) in order to send Windows CPU and network stats to the same path as Linux servers have (to simplify scripting of getting data from Graphite)
 
-We distribute all scripts with `Salt` - our preferred open source management solution. 
+We distribute all scripts with [Salt](http://saltstack.com/) - our preferred open source management solution. 
 
 Once we collect this information for 29 days (something we decided was a safe number in our environment) we analyze it based on the following criteria:
 
